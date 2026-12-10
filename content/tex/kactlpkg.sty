@@ -23,6 +23,7 @@
 \usepackage[normalem]{ulem}
 \usepackage[hidelinks]{hyperref}        % For clickable table of contents
 \usepackage{pdfpages}
+\usepackage{lastpage}
 
 % Config commands
 \newcommand{\subtitle}[1]{
@@ -100,7 +101,7 @@
 		\fi
 	}\hspace{8mm}}%
 }
-\rhead{\thepage}
+\rhead{\thepage/\pageref*{LastPage}}
 %\lhead{}\chead{\thepage}\rhead{}
 \lfoot{}\cfoot{}\rfoot{}
 \fancyheadoffset{0pt}
